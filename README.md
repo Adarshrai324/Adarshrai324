@@ -61,10 +61,6 @@
 
 # Connect With Me
 
-<p align="left">
-<a href="https://github.com/adarshrai324" target="blank">
-<img align="center" src="https://skillicons.dev/icons?i=github" height="40" />
-</a>
 
 <a href="https://www.linkedin.com/in/adarsh-rai-732b9a24b" target="blank">
 <img align="center" src="https://skillicons.dev/icons?i=linkedin" height="40" />

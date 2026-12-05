@@ -43,16 +43,15 @@
   <img src="https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn,opencv,flask" alt="TensorFlow, PyTorch, Scikit-learn, OpenCV, Flask" />
 </p>
 <p>
-  <img src="./assets/numpy.svg" width="48" alt="NumPy" />
-  <img src="./assets/pandas.svg" width="48" alt="Pandas" />
-  <img src="./assets/streamlit.svg" width="48" alt="Streamlit" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/numpy-dark.svg" width="48" alt="NumPy" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/pandas-dark.svg" width="48" alt="Pandas" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/streamlit-dark.svg" width="48" alt="Streamlit" />
 </p>
 
 ### MLOps, Cloud & Tools
 <p>
-  <img src="./assets/mlflow.svg" width="48" alt="MLflow" />
-  <img src="./assets/dvc.svg" width="48" alt="DVC" />
-  <img src="./assets/jupyter.svg" width="48" alt="Jupyter" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/mlflow-dark.svg" width="48" alt="MLflow" />
+  <img src="https://raw.githubusercontent.com/LelouchFR/skill-icons/main/assets/jupyter-dark.svg" width="48" alt="Jupyter" />
   <img src="https://skillicons.dev/icons?i=docker,aws,git,github" alt="Docker, AWS, Git, GitHub" />
 </p>
 
